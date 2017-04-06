@@ -8,3 +8,5 @@ To define an application using the Mvvm based Xamarin Forms model use the follow
     }
 
 The TStartPageViewModel should derive from IPageViewModel or one of the provided Redbridge.Forms view model bases.
+
+[iOSLaunchPage]
