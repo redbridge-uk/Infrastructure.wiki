@@ -8,9 +8,9 @@ Then use this within your FinishedLaunching method on the iOS project AppDelegat
     {
 	    global::Xamarin.Forms.Forms.Init();
         RedbridgeForms.Init();
-	var bootstrapper = new Bootstrapper();
-	LoadApplication(bootstrapper.Create());
-	return base.FinishedLaunching(uiApplication, launchOptions);
+	    var bootstrapper = new Bootstrapper();
+	    LoadApplication(bootstrapper.Create());
+	    return base.FinishedLaunching(uiApplication, launchOptions);
     }  
 
 The bootstrapped defines the configuration for your IOC container (only unity supported at the moment but adding another would be straightforward) and the class of the App itself from your common forms assembly.
